@@ -1,23 +1,23 @@
 Welcome to the git-projects wiki!
 
 
-**Release build**
+1. **Release build**
 >mvn clean install -Prelease-win
 
 * outputDirectory: git-projects-rest\target\release-win
 * packet outputDirectory: git-projects-rest\target\packet-release-win
 
 
-**Users configuration**
+2. **Users configuration**
 
 Copy the **users.yml** file from **packet-git-projects-rest-[version]** to the directory **[user.home]/git-projects/conf**
 
 
-**Run application**
+3. **Run application**
 >java -jar git-projects-rest-[version].jar
 
 
-**REST api**
+4. **REST api**
 
 * List user repositories
 
